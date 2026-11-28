@@ -1,11 +1,11 @@
-<!-- Profile README for github.com/tarun03k (repo name must be exactly "tarun03k") -->
+<!-- Profile README for github.com/tarun05k08 (repo name must be exactly "tarun05k08") -->
 
 <p align="center">
   <img src="assets/banner.svg" alt="Tarun Karmakar banner" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://tarun03k.github.io"><img src="https://img.shields.io/badge/Portfolio-tarun03k.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://tarun05k08.github.io"><img src="https://img.shields.io/badge/Portfolio-tarun05k08.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tarun-karmakar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Bengaluru-India-ec4899?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India">
 </p>
@@ -66,14 +66,14 @@ I started my career in hospitality as a trained chef, and I still love cooking. 
 
 | Project | What it is |
 |---|---|
-| [**ai-job-search-india-template**](https://github.com/tarun03k/ai-job-search-india-template) | India edition of an open-source, Claude Code-based job-search framework: scoring, tailored CVs and cover letters, interview prep. Adapted from Mads Lorentzen's MIT project. |
-| [**Portfolio and case studies**](https://tarun03k.github.io) | Product-management case studies on GenAI developer tooling, API-client migration, licence management and AI pull-request review. |
+| [**ai-job-search-india-template**](https://github.com/tarun05k08/ai-job-search-india-template) | India edition of an open-source, Claude Code-based job-search framework: scoring, tailored CVs and cover letters, interview prep. Adapted from Mads Lorentzen's MIT project. |
+| [**Portfolio and case studies**](https://tarun05k08.github.io) | Product-management case studies on GenAI developer tooling, API-client migration, licence management and AI pull-request review. |
 
 ### 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tarun03k&show_icons=true&hide_border=true&bg_color=0:0ea5e9,100:7c3aed&title_color=ffffff&text_color=ffffff&icon_color=ffffff&theme=transparent" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun03k&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tarun05k08&show_icons=true&hide_border=true&bg_color=0:0ea5e9,100:7c3aed&title_color=ffffff&text_color=ffffff&icon_color=ffffff&theme=transparent" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun05k08&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
 
 ### 🤝 Let's talk
