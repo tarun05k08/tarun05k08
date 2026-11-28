@@ -62,12 +62,21 @@ I started my career in hospitality as a trained chef, and I still love cooking. 
 
 🎓 **Credentials:** IPMA CPM · SAFe PoPM 6.0 · CSPO · CSM · ITIL v4 · MBA (NMIMS Mumbai)
 
+### 🧩 Selected work
+
+Anonymised programme case studies, each with context, my role, what I led and the outcome. Full set in [**case-studies**](https://github.com/tarun05k08/case-studies).
+
+- 🤖 [**GenAI coding assistant, POC to 3,500+ developers**](https://github.com/tarun05k08/case-studies/blob/main/01-genai-coding-assistant.md): 95% adoption, about 6 hours saved per developer per week.
+- 🔍 [**AI pull-request review agent and model routing**](https://github.com/tarun05k08/case-studies/blob/main/02-ai-pr-review-and-model-routing.md): evidence-based release gates and about 30% lower Azure token cost.
+- 🛡️ [**Software supply-chain governance**](https://github.com/tarun05k08/case-studies/blob/main/03-software-supply-chain-governance.md): SBOM and licence visibility across 16,000+ repositories.
+- 🔁 [**Retiring Postman for 2,000+ developers**](https://github.com/tarun05k08/case-studies/blob/main/04-postman-to-bruno-migration.md): a change plan that combined leadership, support and enforcement.
+
 ### 🚀 Featured projects
 
 | Project | What it is |
 |---|---|
 | [**ai-job-search-india-template**](https://github.com/tarun05k08/ai-job-search-india-template) | India edition of an open-source, Claude Code-based job-search framework: scoring, tailored CVs and cover letters, interview prep. Adapted from Mads Lorentzen's MIT project. |
-| [**Portfolio and case studies**](https://tarun05k08.github.io) | Product-management case studies on GenAI developer tooling, API-client migration, licence management and AI pull-request review. |
+| [**Portfolio site**](https://tarun05k08.github.io) | Product-management case studies on GenAI developer tooling, API-client migration, licence management and AI pull-request review. |
 
 ### 📈 GitHub stats
 
