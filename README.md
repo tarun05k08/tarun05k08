@@ -70,6 +70,7 @@ Anonymised programme case studies, each with context, my role, what I led and th
 - 🔍 [**AI pull-request review agent and model routing**](https://github.com/tarun05k08/case-studies/blob/main/02-ai-pr-review-and-model-routing.md): evidence-based release gates and about 30% lower Azure token cost.
 - 🛡️ [**Software supply-chain governance**](https://github.com/tarun05k08/case-studies/blob/main/03-software-supply-chain-governance.md): SBOM and licence visibility across 16,000+ repositories.
 - 🔁 [**Retiring Postman for 2,000+ developers**](https://github.com/tarun05k08/case-studies/blob/main/04-postman-to-bruno-migration.md): a change plan that combined leadership, support and enforcement.
+- 🗺️ [**Mock programme: roadmap and RAID log**](https://github.com/users/tarun05k08/projects/2): a fictional GitHub Project showing how I structure delivery, with milestones, a RAID board and a roadmap.
 
 ### 🚀 Featured projects
 
