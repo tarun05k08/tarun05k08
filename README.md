@@ -81,5 +81,4 @@ I started my career in hospitality as a trained chef, and I still love cooking. 
 Open to conversations about **AI programme delivery**, **platform engineering** and **career coaching**. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tarun-karmakar).
 
 <p align="center">
-  <img src="assets/banner.svg" alt="" width="100%" height="60" />
 </p>
