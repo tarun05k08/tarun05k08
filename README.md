@@ -1,7 +1,7 @@
 <!-- Profile README for github.com/tarun03k (repo name must be exactly "tarun03k") -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0ea5e9,50:7c3aed,100:ec4899&text=Tarun%20Karmakar&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Senior%20Technical%20Program%20Manager%20%C2%B7%20Enterprise%20AI%20%26%20Product%20Delivery&descAlignY=60&descSize=18" alt="Tarun Karmakar banner" />
+  <img src="assets/banner.svg" alt="Tarun Karmakar banner" width="100%" />
 </p>
 
 <p align="center">
@@ -81,5 +81,5 @@ I started my career in hospitality as a trained chef, and I still love cooking. 
 Open to conversations about **AI programme delivery**, **platform engineering** and **career coaching**. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tarun-karmakar).
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:ec4899,50:7c3aed,100:0ea5e9" alt="footer" />
+  <img src="assets/banner.svg" alt="" width="100%" height="60" />
 </p>
