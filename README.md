@@ -1,3 +1,11 @@
+## Connect
+
+[Portfolio](https://tarun05k08.github.io/portfolio-site/) · [LinkedIn](https://www.linkedin.com/in/tarun-karmakar)
+
+> Independently maintained personal profile and projects. Employer references reflect my own experience and are not official employer statements or endorsements.
+
+---
+
 <!-- Profile README for github.com/tarun05k08 (repo name must be exactly "tarun05k08") -->
 
 <p align="center">
@@ -5,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tarun05k08.github.io"><img src="https://img.shields.io/badge/Portfolio-tarun05k08.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://tarun05k08.github.io/portfolio-site/"><img src="https://img.shields.io/badge/Portfolio-tarun05k08.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tarun-karmakar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Bengaluru-India-ec4899?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India">
 </p>
