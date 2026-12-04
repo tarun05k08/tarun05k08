@@ -1,6 +1,6 @@
 ## Connect
 
-[Portfolio](https://tarun05k08.github.io/portfolio-site/) · [LinkedIn](https://www.linkedin.com/in/tarun-karmakar)
+[Portfolio](https://tarun05k08.github.io/portfolio-site/) · [LinkedIn](https://www.linkedin.com/in/tarun-karmakar) · [CV access (manual review)](https://tarun05k08.github.io/portfolio-site/recruiter-verification.html)
 
 > Independently maintained personal profile and projects. Employer references reflect my own experience and are not official employer statements or endorsements.
 
